@@ -1,0 +1,165 @@
+* { 
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    word-break: keep-all;
+}
+
+.text1{
+    background-color: black;
+    width:24.7vw;
+    height:20vh;
+    padding: 20px;
+    position: absolute; 
+    top: 0px;
+    left: 0px;
+}
+
+.text2{
+    background-color: black;
+    width:25vw;
+    height:40vh;
+    padding: 20px;
+    position: absolute; 
+    top: 0vw;
+    left: 25vw;
+   
+}
+.text3{
+    background-color: black;
+    width:10vw;
+    height:13vh;
+    padding: 20px;
+    position: absolute; 
+    top: 0px;
+    left: 50.3vw;
+}
+
+.text4{
+    background-color: black;
+    width:10vw;
+    height:13vh;
+    padding: 20px;
+    position: absolute; 
+    top: 0vw;
+    left: 60.6vw;
+   
+}
+.text5{
+    background-color: black;
+    width:15vw;
+    height:13vh;
+    padding: 20px;
+    position: absolute; 
+    top: 0px;
+    left: 70.9vw;
+}
+
+.text6{
+    background-color: black;
+    width:13vw;
+    height:9vh;
+    padding: 20px;
+    position: absolute; 
+    top: 0vw;
+    right:0.5vw;
+   
+}
+.text7{
+    background-color: black;
+    width:25vw;
+    height:10vh;
+    padding: 20px;
+    position: absolute; 
+    top: 40.3vh;
+    left: 25vw;
+}
+
+.text8{
+    background-color: black;
+    width:5vw;
+    height:28vh;
+    padding: 20px;
+    position: absolute; 
+    bottom: 5vh;
+    left: 0vw;
+}
+   
+.text9{
+    background-color: black;
+    width:10vw;
+    height:18vh;
+    padding: 20px;
+    position: absolute; 
+    bottom:10vh;
+    left: 10vw;
+}
+
+.text10{
+    background-color: black;
+    width:10vw;
+    height:18vh;
+    padding: 20px;
+    position: absolute; 
+    bottom: 10vh;
+    left: 25vw;
+}
+
+.text11{
+    background-color: black;
+    width:10vw;
+    height:18vh;
+    padding: 20px;
+    position: absolute; 
+    bottom: 10vh;
+    left: 40vw;
+}
+
+.text12{
+    background-color: black;
+    width:5vw;
+    height:35vh;
+    padding: 20px;
+    position: absolute; 
+    bottom: 0vh;
+    left: 55vw;
+}
+.text13{
+    background-color: black;
+    width:25vw;
+    height: 0.5vh;
+    padding: 20px;
+    position: absolute; 
+    bottom: 0vh;
+    left: 70vw;
+}
+.text14{
+    background-color: black;
+    width:20vw;
+    height:15vh;
+    padding: 20px;
+    position: absolute; 
+    top: 30vh;
+    right: 0.5vw;
+}
+@media (max-width: 768px) {
+    .text8,
+    .text9,
+    .text10,
+    .text11,
+    .text12,
+    .text13,
+    .text14 {
+        bottom: auto;
+        width: 45vw;
+        height: auto;
+    }
+
+    .text8  { left: 2vw;  top: 60vh; }
+    .text9  { left: 52vw; top: 60vh; }
+    .text10 { left: 2vw;  top: 72vh; }
+    .text11 { left: 52vw; top: 72vh; }
+    .text12 { left: 2vw;  top: 84vh; }
+    .text13 { left: 52vw; top: 84vh; }
+    .text14 { left: 2vw;  top: 96vh; right: auto; width: 96vw; }
+}
